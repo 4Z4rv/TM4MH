@@ -1,5 +1,6 @@
-> https://w7lio.github.io/0BsII/welcome-to-npc-town   
 > https://w7lio.github.io/0BsII/tensei-shitara-npc-isekai-datta-ken  
+> https://w7lio.github.io/0BsII/npc-seikatsu-ikirutame-ni-haramaseru  
+> https://w7lio.github.io/0BsII/welcome-to-npc-town   
 
 
 > https://w7lio.github.io/0BsII/Bluezoo-TheNpcSech   
