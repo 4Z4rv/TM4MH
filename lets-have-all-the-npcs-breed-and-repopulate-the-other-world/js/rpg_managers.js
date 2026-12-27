@@ -2839,7 +2839,10 @@ PluginManager.onError = function(e) {
 };
 
 (function () {
-  var prefix = location.pathname.replace(/index\.html$/, '');
+  var parts = location.pathname.split('/').filter(function (s) {
+    return s && s !== 'index.html';
+  });
+  var prefix = parts[parts.length - 1] || 'game';
   var oldKey = StorageManager.webStorageKey;
   StorageManager.webStorageKey = function (savefileId) {
     return prefix + ':' + oldKey.call(this, savefileId);
