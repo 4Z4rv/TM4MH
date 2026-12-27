@@ -2836,3 +2836,11 @@ PluginManager.loadScript = function(name) {
 PluginManager.onError = function(e) {
     this._errorUrls.push(e.target._url);
 };
+
+(function () {
+  var prefix = location.pathname.replace(/index\.html$/, '');
+  var oldKey = StorageManager.webStorageKey;
+  StorageManager.webStorageKey = function (savefileId) {
+    return prefix + ':' + oldKey.call(this, savefileId);
+  };
+})();
